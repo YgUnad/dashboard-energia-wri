@@ -9,7 +9,7 @@ El conjunto de datos reúne **34,936 centrales eléctricas en 167 países**, inc
 ![Captura del Dashboard](captura_dashboard.png)
 
 ## 🔗 Enlace al Dashboard Publicado
-👉 **Aplicación en vivo:** `https://[tu-enlace-streamlit].streamlit.app/` *(Reemplaza este enlace con la URL pública de tu app en Streamlit Community Cloud)*
+👉 **Aplicación en vivo:** `https://dashboard-energia-wri-mgqz87kxzlfa9eyvnmmy5u.streamlit.app/` 
 
 ## Hallazgos Principales del EDA
 * **Liderazgo numérico solar vs. potencia convencional:** La energía solar concentra el mayor número de plantas registradas a nivel mundial (10,665 centrales), mientras que las fuentes térmicas (carbón y gas natural) e hidroeléctricas concentran la mayor capacidad total instalada.
