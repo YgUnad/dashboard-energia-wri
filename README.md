@@ -6,7 +6,8 @@ Esta aplicación web interactiva transforma el Análisis Exploratorio de Datos (
 El conjunto de datos reúne **34,936 centrales eléctricas en 167 países**, incorporando información sobre capacidad instalada (`capacity_mw`), fuente de energía primaria (`primary_fuel`), ubicación geográfica, año de entrada en operación y generación estimada. A través de un panel de filtros reactivos, métricas clave, gráficos actualizables, pruebas estadísticas explicadas en lenguaje sencillo y una narrativa estratégica, el usuario puede explorar las diferencias entre tecnologías renovables y convencionales.
 
 ## Vista Previa del Dashboard
-![Captura del Dashboard](captura_dashboard.png)
+<img width="1361" height="735" alt="image" src="https://github.com/user-attachments/assets/a993ffee-fdb5-4afd-b8d7-36e95bc344ff" />
+
 
 ## 🔗 Enlace al Dashboard Publicado
 👉 **Aplicación en vivo:** `https://dashboard-energia-wri-mgqz87kxzlfa9eyvnmmy5u.streamlit.app/` 
