@@ -7,7 +7,8 @@ El conjunto de datos reúne **34,936 centrales eléctricas en 167 países**, inc
 
 ## Vista Previa del Dashboard
 
-<img width="1365" height="722" alt="image" src="https://github.com/user-attachments/assets/5b81261d-5652-45d3-a880-ba4549aeecc3" />
+
+<img width="1365" height="717" alt="captura_dashboard" src="https://github.com/user-attachments/assets/669e4fbc-9077-44fb-b4d7-449e1b4711d8" />
 
 
 ## 🔗 Enlace al Dashboard Publicado
